@@ -4,7 +4,7 @@ Currently, it supports pgRouting's following functions.
 
 # Supported functions
 
-## pgRouting-2.x
+## pgRouting-2.0
 <table>
 <tr><th>module</th><th>function</th><th>runnable</th><th>exportable</th>
 <tr><td rowspan="8">(lib)routing.*</td><td>pgr_dijkstra</td><td>yes</td><td>yes</td></tr>
