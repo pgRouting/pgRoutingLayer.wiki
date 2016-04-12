@@ -30,13 +30,11 @@
 * Buttons:
   * *Preview*: Draws in the canvas the resulting path.
   * *Clear Preview*: Removes from the canvas objects generated with *Preview*
-  * *Export*: Creates a *one row per edge* layer named:
+  * *Export*: Creates a *one row per edge* line geometry layer
+  * *Export Merged*: Creates a *one row per path* multiline geometry layer
+* Layer name:
 ```
-      (< U|D >) astar: < source_id > to < target_id> BBOX(< bbox >)
-```
-  * *Export Merged*: Creates a one row with a multi string geometry layer named:
-```
-      (M< U|D >) astar: < source_id > to < target_id> BBOX(< bbox >)
+      (< M >< U|D >) astar: < source_id >  to < target_id>  BBOX(< bbox >)
 ```
 
 
@@ -46,13 +44,11 @@
 * Buttons:
   * *Preview*: Draws in the canvas the resulting path
   * *Clear Preview*: Removes from the canvas objects generated with *Preview*
-  * *Export*: Creates a *one row per edge* layer named:
+  * *Export*: Creates a *one row per edge* line geometry layer
+  * *Export Merged*: Creates a *one row per path* multiline geometry layer
+* Layer name:
 ```
-      (< U|D >) bdAstar: < source_id > to < target_id> BBOX(< bbox >)
-```
-  * *Export Merged*: Creates a one row with a multi string geometry layer named:
-```
-      (M< U|D >) bdAstar: < source_id > to < target_id> BBOX(< bbox >)
+      (< M >< U|D >) bdAstar: < source_id >  to < target_id>  BBOX(< bbox >)
 ```
 
 
@@ -62,14 +58,13 @@
 * Buttons:
   * *Preview*: Draws in the canvas the resulting path
   * *Clear Preview*: Removes from the canvas objects generated with *Preview*
-  * *Export*: Creates a *one row per edge* layer named:
+  * *Export*: Creates a *one row per edge* line geometry layer
+  * *Export Merged*: Creates a *one row per path* multiline geometry layer
+* Layer name:
 ```
-      (< U|D >) bdDijkstra: < source_id > to < target_id> BBOX(< bbox >)
+      (< M >< U|D >) bdDijkstra: < source_id >  to < target_id>  BBOX(< bbox >)
 ```
-  * *Export Merged*: Creates a one row with a multi string geometry layer named:
-```
-      (M< U|D >) bdDijkstra: < source_id > to < target_id> BBOX(< bbox >)
-```
+
 
 # pgr_dijkstra
 * Uses BBOX of the QGIS canvas to limit the resulting path(s)
@@ -78,13 +73,11 @@
 * Buttons:
   * *Preview*: Draws in the canvas the resulting path
   * *Clear Preview*: Removes from the canvas objects generated with *Preview*
-  * *Export*: Creates a *one row per edge* layer named:
+  * *Export*: Creates a *one row per edge* line geometry layer
+  * *Export Merged*: Creates a *one row per path* multiline geometry layer
+* Layer name:
 ```
-      (< U|D >) dijkstra: [< source_ids >] to [< target_ids>] BBOX(< bbox >)
-```
-  * *Export Merged*: Creates a *one row per path* multi string geometry layer named:
-```
-      (M< U|D >) dijkstra: < source_id > to < target_id> BBOX(< bbox >)
+      (< M >< U|D >) dijkstra: < source_ids > to < target_ids> BBOX(< bbox >)
 ```
 
 # pgr_drivingDistance
@@ -93,13 +86,11 @@
 * Buttons:
   * *Preview*: Draws in the canvas points within the driving distance
   * *Clear Preview*: Removes from the canvas objects generated with *Preview*
-  * *Export*: Creates a *one row per point* point geometry layer named:
+  * *Export*: Creates a *one row per point* point geometry layer
+  * *Export Merged*: Creates a *one row per edge* line geometry layer
+* Layer name:
 ```
-      (< U|D >) drivingDistance: [< source_ids >] dd = < value > BBOX(< bbox >)
-```
-  * *Export Merged*: Creates a *one row per edge* line geometry layer named:
-```
-      (M< U|D >) drivingDistance: < source_ids > dd = < value > BBOX(< bbox >)
+      (< M >< U|D >) drivingDistance: < source_ids > dd = < value > BBOX(< bbox >)
 ```
 
 # pgr_kDijkstra(Cost)
