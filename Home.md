@@ -17,20 +17,20 @@ For the following table.
 
 | function | manual | 2.0 | 2.1 | 2.2
 | ----------| ------ | -----| -----| ----|
-| pgr_alphashape | [[pgr_alphashape]] | int | ANY  | ANY 
-| pgr_astar | [[pgr_astar]] | int | int | int 
-| pgr_bdAstar| [[pgr_bdAstar]] | int | int | int 
-| pgr_bdDijkstra| [[pgr_bdDijkstra]] | int | int | int 
-| pgr_dijkstra | [[pgr_dijkstra]] | int/one | ANY/many  | ANY/many 
-| pgr_drivingDistance| [[pgr_drivingDistance]] | int/one | ANY/many  | ANY/many 
-| pgr_kDijkstra(Cost)| [[pgr_kDijkstra(Cost)]] | int | int | dep int
-| pgr_kDijkstra(Path)| [[pgr_kDijkstra(Path)]] | int | int | dep int -> pgr_dijkstra
-| pgr_ksp| [[pgr_ksp]] | int | ANY  | ANY 
-| pgr_trsp(Node)| [[pgr_trsp(Node)]] | int | int | int 
-| pgr_trsp(Edge)| [[pgr_trsp(Edge)]] | int | int | int 
-| pgr_trsp(via edges)| [[pgr_trsp(via edges)]] | -- | int | int 
-| pgr_trsp(via vertex)| [[pgr_trsp(via vertex)]] | -- | int | int 
-| pgr_tsp(Euclidean distances) | [[pgr_tsp(Euclidean distances)]] | int | int | int 
+| pgr_alphashape | [pgr_alphashape](https://github.com/pgRouting/pgRoutingLayer/wiki/Manual-for-pgRoutingLayers-Qgis-plug-in#pgr_astar) | int | ANY  | ANY 
+| pgr_astar | [pgr_astar](https://github.com/pgRouting/pgRoutingLayer/wiki/Manual-for-pgRoutingLayers-Qgis-plug-in#pgr_astar)| int | int | int 
+| pgr_bdAstar| [pgr_bdAstar](https://github.com/pgRouting/pgRoutingLayer/wiki/Manual-for-pgRoutingLayers-Qgis-plug-in#pgr_astar) | int | int | int 
+| pgr_bdDijkstra| [pgr_bdDijkstra](https://github.com/pgRouting/pgRoutingLayer/wiki/Manual-for-pgRoutingLayers-Qgis-plug-in#pgr_astar) | int | int | int 
+| pgr_dijkstra | [pgr_dijkstra](https://github.com/pgRouting/pgRoutingLayer/wiki/Manual-for-pgRoutingLayers-Qgis-plug-in#pgr_astar) | int/one | ANY/many  | ANY/many 
+| pgr_drivingDistance| [pgr_drivingDistance](https://github.com/pgRouting/pgRoutingLayer/wiki/Manual-for-pgRoutingLayers-Qgis-plug-in#pgr_astar) | int/one | ANY/many  | ANY/many 
+| pgr_kDijkstra(Cost)| [pgr_kDijkstra(Cost)](https://github.com/pgRouting/pgRoutingLayer/wiki/Manual-for-pgRoutingLayers-Qgis-plug-in#pgr_astar) | int | int | dep int
+| pgr_kDijkstra(Path)| [pgr_kDijkstra(Path)](https://github.com/pgRouting/pgRoutingLayer/wiki/Manual-for-pgRoutingLayers-Qgis-plug-in#pgr_astar) | int | int | dep int -> pgr_dijkstra
+| pgr_ksp| [pgr_ksp](https://github.com/pgRouting/pgRoutingLayer/wiki/Manual-for-pgRoutingLayers-Qgis-plug-in#pgr_astar) | int | ANY  | ANY 
+| pgr_trsp(Node)| [pgr_trsp(Node)](https://github.com/pgRouting/pgRoutingLayer/wiki/Manual-for-pgRoutingLayers-Qgis-plug-in#pgr_astar) | int | int | int 
+| pgr_trsp(Edge)| [pgr_trsp(Edge)](https://github.com/pgRouting/pgRoutingLayer/wiki/Manual-for-pgRoutingLayers-Qgis-plug-in#pgr_astar) | int | int | int 
+| pgr_trsp(via edges)| [pgr_trsp(via edges)](https://github.com/pgRouting/pgRoutingLayer/wiki/Manual-for-pgRoutingLayers-Qgis-plug-in#pgr_astar) | -- | int | int 
+| pgr_trsp(via vertex)| [pgr_trsp(via vertex)](https://github.com/pgRouting/pgRoutingLayer/wiki/Manual-for-pgRoutingLayers-Qgis-plug-in#pgr_astar) | -- | int | int 
+| pgr_tsp(Euclidean distances) | [pgr_tsp(Euclidean distances)](https://github.com/pgRouting/pgRoutingLayer/wiki/Manual-for-pgRoutingLayers-Qgis-plug-in#pgr_astar) | int | int | int 
 
 
 
