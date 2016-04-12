@@ -105,7 +105,7 @@
 # pgr_kDijkstra(Cost)
 * Uses BBOX of the QGIS canvas to limit the edges in the query
 * *pgr-v2.0*, *pgr-v2.1*, *pgr-v2.2*: Identifiers are converted to ``int4`` type. Costs are converted to ``float8``
-* *pgr-v2.2*: Function is being deprecated in favour of ``pgr_dijkstraCost`` which is not yet implemented in this plugin.
+* *pgr-v2.2*: Function is being *deprecated* in favour of ``pgr_dijkstraCost`` which is not yet implemented in this plugin.
 * Buttons:
   * *Preview*: Draws in the canvas a straight line from the start_vid and a label with the cost information at the target_vid.
   * *Clear Preview*: Removes from the canvas the objects generated with *Preview*
