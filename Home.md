@@ -17,7 +17,7 @@ For the following table.
 
 | function | manual | 2.0 | 2.1 | 2.2
 | ----------| ------ | -----| -----| ----|
-| pgr_alphashape | [pgr_alphashape](https://github.com/pgRouting/pgRoutingLayer/wiki/Manual-for-pgRoutingLayers-Qgis-plug-in#pgr_astar) | int | ANY  | ANY 
+| pgr_alphaShape | [pgr_alphaShape](https://github.com/pgRouting/pgRoutingLayer/wiki/Manual-for-pgRoutingLayers-Qgis-plug-in#pgr_astar) | int | ANY  | ANY 
 | pgr_astar | [pgr_astar](https://github.com/pgRouting/pgRoutingLayer/wiki/Manual-for-pgRoutingLayers-Qgis-plug-in#pgr_astar)| int | int | int 
 | pgr_bdAstar| [pgr_bdAstar](https://github.com/pgRouting/pgRoutingLayer/wiki/Manual-for-pgRoutingLayers-Qgis-plug-in#pgr_astar) | int | int | int 
 | pgr_bdDijkstra| [pgr_bdDijkstra](https://github.com/pgRouting/pgRoutingLayer/wiki/Manual-for-pgRoutingLayers-Qgis-plug-in#pgr_astar) | int | int | int 
