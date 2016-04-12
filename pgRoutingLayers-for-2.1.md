@@ -28,7 +28,7 @@
 * Uses BBOX of the QGIS canvas to limit the edges in the query
 * *pgr-v2.0*, *pgr-v2.1* & *pgr-v2.2*: Identifiers are converted to ``int4`` type. costs are converted to ``float8``
 * Buttons:
-  * *Preview*: Draws in the canvas the area of the alpha shape
+  * *Preview*: Draws in the canvas the resulting path.
   * *Clear Preview*: Removes from the canvas objects generated with *Preview*
   * *Export*: Creates a *one row per edge* layer named:
 ```
@@ -44,7 +44,7 @@
 * Uses BBOX of the QGIS canvas to limit the edges in the query
 * *pgr-v2.0*, *pgr-v2.1* & *pgr-v2.2*: Identifiers are converted to ``int4`` type. costs are converted to ``float8``
 * Buttons:
-  * *Preview*: Draws in the canvas the area of the alpha shape
+  * *Preview*: Draws in the canvas the resulting path
   * *Clear Preview*: Removes from the canvas objects generated with *Preview*
   * *Export*: Creates a *one row per edge* layer named:
 ```
@@ -60,7 +60,7 @@
 * Uses BBOX of the QGIS canvas to limit the edges in the query
 * *pgr-v2.0*, *pgr-v2.1* & *pgr-v2.2*: Identifiers are converted to ``int4`` type. costs are converted to ``float8``
 * Buttons:
-  * *Preview*: Draws in the canvas the area of the alpha shape
+  * *Preview*: Draws in the canvas the resulting path
   * *Clear Preview*: Removes from the canvas objects generated with *Preview*
   * *Export*: Creates a *one row per edge* layer named:
 ```
@@ -72,8 +72,8 @@
 ```
 
 # pgr_dijkstra
-* Uses BBOX of the QGIS canvas to limit the edges in the query
-* *pgr-v2.0*: Identifiers are converted to ``int4`` type. costs are converted to ``float8``
+* Uses BBOX of the QGIS canvas to limit the resulting path(s)
+* *pgr-v2.0*: Identifiers are converted to ``int4`` type. costs are converted to ``float8``; single source & target.
 , *pgr-v2.1* & *pgr-v2.2*: Multiple source & target
 * Buttons:
   * *Preview*: Draws in the canvas the area of the alpha shape
@@ -82,7 +82,7 @@
 ```
       (< U|D >) dijkstra: [< source_ids >] to [< target_ids>] BBOX(< bbox >)
 ```
-  * *Export Merged*: Creates a one row with a multi string geometry layer named:
+  * *Export Merged*: Creates a *one row per path* multi string geometry layer named:
 ```
       (M< U|D >) dijkstra: < source_id > to < target_id> BBOX(< bbox >)
 ```
