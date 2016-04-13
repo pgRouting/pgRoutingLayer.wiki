@@ -30,7 +30,7 @@ For the following table.
 | pgr_trsp(Edge)| [pgr_trsp(Edge)](https://github.com/pgRouting/pgRoutingLayer/wiki/pgRoutingLayers-for-2.1#pgr_trspedge) | int | int | int 
 | pgr_trsp(via edges)| [pgr_trsp(via edges)](https://github.com/pgRouting/pgRoutingLayer/wiki/pgRoutingLayers-for-2.1#pgr_trspvia-edges) | -- | int | int 
 | pgr_trspviavertex| [pgr_trsp(via vertex)](https://github.com/pgRouting/pgRoutingLayer/wiki/pgRoutingLayers-for-2.1#pgr_trsp(via-vertex)) | -- | int | int 
-| pgr_tspeuclideandistances | [pgr_tsp(Euclidean distances)](https://github.com/pgRouting/pgRoutingLayer/wiki/pgRoutingLayers-for-2.1#pgr_tsp(Euclidean distances)) | int | int | int 
+| pgr_tspeuclidean-distances | [pgr_tsp(Euclidean distances)](https://github.com/pgRouting/pgRoutingLayer/wiki/pgRoutingLayers-for-2.1#pgr_tsp(Euclidean distances)) | int | int | int 
 
 
 
