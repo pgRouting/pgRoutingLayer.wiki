@@ -29,8 +29,8 @@ For the following table.
 | pgr_trsp(Node)| [pgr_trsp(Node)](https://github.com/pgRouting/pgRoutingLayer/wiki/pgRoutingLayers-for-2.1#pgr_trspnode) | int | int | int 
 | pgr_trsp(Edge)| [pgr_trsp(Edge)](https://github.com/pgRouting/pgRoutingLayer/wiki/pgRoutingLayers-for-2.1#pgr_trspedge) | int | int | int 
 | pgr_trsp(via edges)| [pgr_trsp(via edges)](https://github.com/pgRouting/pgRoutingLayer/wiki/pgRoutingLayers-for-2.1#pgr_trspvia-edges) | -- | int | int 
-| pgr_trspviavertex| [pgr_trsp(via vertex)](https://github.com/pgRouting/pgRoutingLayer/wiki/pgRoutingLayers-for-2.1#pgr_trsp(via-vertex)) | -- | int | int 
-| pgr_tspeuclidean-distances | [pgr_tsp(Euclidean distances)](https://github.com/pgRouting/pgRoutingLayer/wiki/pgRoutingLayers-for-2.1#pgr_tsp(Euclidean distances)) | int | int | int 
+| pgr_trsp(via vertex)| [pgr_trsp(via vertex)](https://github.com/pgRouting/pgRoutingLayer/wiki/pgRoutingLayers-for-2.1#pgr_trspvia-vertex) | -- | int | int 
+| pgr_tspe(Euclidean-distances) | [pgr_tsp(Euclidean distances)](https://github.com/pgRouting/pgRoutingLayer/wiki/pgRoutingLayers-for-2.1#pgr_tspeuclidean-distances) | int | int | int 
 
 
 
