@@ -176,7 +176,9 @@ The export merge results
   * *Export Merged*: Creates a *one row* line geometry layer. One row is generated.
 
 LIMITATIONS
-  * Does not work on points that are on the same edge
+
+* *Export* and *Export Merged*:
+  * Does not work on points that are on the same edge.
 
 # pgr_trsp(via vertex)
 * Uses BBOX of the QGIS canvas to limit the edges in the query
