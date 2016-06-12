@@ -172,6 +172,11 @@ The export merge results
 * Buttons:
   * *Preview*: Draws in the canvas the resulting path
   * *Clear Preview*: Removes from the canvas objects generated with *Preview*
+  * *Export*: Creates a *one row per edge* line geometry layer.
+  * *Export Merged*: Creates a *one row* line geometry layer. One row is generated.
+
+LIMITATIONS
+  * Does not work on points that are on the same edge
 
 # pgr_trsp(via vertex)
 * Uses BBOX of the QGIS canvas to limit the edges in the query
@@ -179,8 +184,8 @@ The export merge results
 * Buttons:
   * *Preview*: Draws in the canvas the resulting path
   * *Clear Preview*: Removes from the canvas objects generated with *Preview*
-  * *Export*: Creates a *one row per edge* line geometry layer
-  * *Export Merged*: Creates a *one row per path* multiline geometry layer. One row is generated.
+  * *Export*: Creates a *one row per edge* line geometry layer.
+  * *Export Merged*: Creates a *one row* line geometry layer. One row is generated.
 * Layer name:
 ```
       (< M >< U|D >) trsp(via vertex): < source_id > to < tarjets_id >  BBOX(< bbox >)
