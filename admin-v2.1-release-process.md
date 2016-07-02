@@ -50,6 +50,19 @@ git merge --no-ff develop
 git push origin master
 ```
 
+### Create the 2.1.0 tag
+
+- [ ] The current version 2.1 make the tag
+
+```
+git checkout master
+git tag -a -m "Create the pgRoutingLayer-2.1.0 tag" pgRoutingLayer-2.1.0
+git push --tags
+```
+- [ ] make the release:
+https://github.com/pgRouting/pgRoutingLayer/releases/tag/pgRoutingLayer-2.1.0
+- [ ] Put the link of the closed issues
+- [ ] Add some comments about changes
 
 
 
