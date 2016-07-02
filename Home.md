@@ -2,6 +2,8 @@ PgRouting Layer is a plugin for QGIS that serves as a GUI for [pgRouting](http:/
 
 Currently, it supports pgRouting's following functions.
 
+- [Anita Graser quick Start](https://anitagraser.com/tag/pgrouting-layer)
+
 # pgRoutingLayer for 2.1 Supported functions **WORK IN PROGRESS**
 
 For the following table.
