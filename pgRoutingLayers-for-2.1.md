@@ -25,8 +25,9 @@
 ```
   
 # pgr_astar
+
 * Uses BBOX of the QGIS canvas to limit the edges in the query
-* *pgr-v2.0*, *pgr-v2.1* & *pgr-v2.2*: Identifiers are converted to ``int4`` type. Costs are converted to ``float8``
+* *pgr-v2.0*, *pgr-v2.1* & *pgr-v2.2* & *pgr-v2.3*: Identifiers are converted to ``int4`` type. Costs are converted to ``float8``
 * Buttons:
   * *Preview*: Draws in the canvas the resulting path.
   * *Clear Preview*: Removes from the canvas objects generated with *Preview*
@@ -37,9 +38,14 @@
       (< M >< U|D >) astar: < source_id >  to < target_id>  BBOX(< bbox >)
 ```
 
-In the following image we ran an undirected **pgr_astar** from 2 to 3, and we can see that astar has a bug. (Should go directly from 2 to 3.
+Example: **pgr_astar** from 2 to 3 on Undirected graph:
 
-![u astar 2 to 3 bbox -0 3 -0 12 4 3 4 12](https://cloud.githubusercontent.com/assets/5035290/14548648/6acffd6e-027e-11e6-834a-fc5faa611c21.jpg)
+pgRouting versions | graph | note
+------------------- | --------- | --------
+v2.0 v2.1 v2.2 | <img src="https://cloud.githubusercontent.com/assets/5035290/18722838/d1ef2be6-7ffb-11e6-8d5c-d226f4e58d28.png"  height="150"> | pgr_astar has a bug
+v2.3 | <img src="https://cloud.githubusercontent.com/assets/5035290/18722841/d4cd82ea-7ffb-11e6-8a1d-6dfc9330a406.png"  height="150"> | pgr_astar bug is fixed
+
+
 
 # pgr_bdAstar
 * Uses BBOX of the QGIS canvas to limit the edges in the query
