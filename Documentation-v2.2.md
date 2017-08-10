@@ -20,7 +20,8 @@ This 2.2 version of pgRoutingLayer works depending on the pgRouting version as f
 In the following table:
 - an "X" means that the function is not available
 - an "A" means that the function supports ANY-INTEGER & ANY-NUMERICAL
-- an "M" means that "many" sources/targets can be used.
+- an "MS" means that many sources can be used.
+- an "MT" means that many targets can be used.
 - an "I" means that the function supports `id` and `float`
 
 
@@ -30,11 +31,11 @@ In the following table:
 | [pgr_astar](#pgr_astar)| O | int | int  | | 
 | [pgr_bdastar](#pgr_bdastar) | O | int | int  | | 
 | [pgr_bddijkstra](#pgr_bddijkstra) | O | int | int  | | 
-| [pgr_dijkstra](#pgr_dijkstra) | I | A, M | A, M | A, M |A, M | A, M
-| [pgr_drivingdistance](#pgr_drivingdistance) | I | A, M | A, M | A, M |A, M | A, M 
+| [pgr_dijkstra](#pgr_dijkstra) | I | A, MS, MT | A, MS, MT | A, MS, MT  |A, MS, MT  | A, MS, MT 
+| [pgr_drivingdistance](#pgr_drivingdistance) | I | A, MS, MT | A, MS, MT | A, MS, MT  |A, MS, MT  | A, MS, MT 
 | [pgr_kDijkstra(Cost)](#pgr_kdijkstracost) | I | I | X | X | X | X 
 | [pgr_kDijkstra(Path)](#pgr_kdijkstrapath) | I | I | X | X | X | X 
-| [pgr_ksp](#pgr_ksp) | I | A, M | A, M | A, M |A, M | A, M
+| [pgr_ksp](#pgr_ksp) | I | A, MS, MT | A, MS, MT | A, MS, MT  |A, MS, MT  | A, MS, MT 
 | [pgr_trsp(Node)](#pgr_trspnode) | I | I | I  | | 
 | [pgr_trsp(Edge)](#pgr_trspedge) | I | I | I  | |
 | [pgr_trsp(via edges)](#pgr_trspvia-edges) | X | I | int  | | 
