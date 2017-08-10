@@ -20,6 +20,7 @@ This 2.2 version of pgRoutingLayer works depending on the pgRouting version as f
 In the following table:
 - an "X" means that the function is not available
 - an "R" means that the function is using the re-factored version (supporting ANY-INTEGER & ANY-NUMERICAL)
+- an "M" means that "many" sources/targets can be used.
 - an "O" means that the function is using the original function (supporting `id` and `float`)
 
 
@@ -29,11 +30,11 @@ In the following table:
 | [pgr_astar](#pgr_astar)| O | int | int  | | 
 | [pgr_bdastar](#pgr_bdastar) | O | int | int  | | 
 | [pgr_bddijkstra](#pgr_bddijkstra) | O | int | int  | | 
-| [pgr_dijkstra](#pgr_dijkstra) | O | R | R | R |R | R 
-| [pgr_drivingdistance](#pgr_drivingdistance) | O | R | R | R |R | R
+| [pgr_dijkstra](#pgr_dijkstra) | O | RM | RM | RM |RM | RM 
+| [pgr_drivingdistance](#pgr_drivingdistance) | O | RM | RM | RM |RM | RM 
 | [pgr_kDijkstra(Cost)](#pgr_kdijkstracost) | O | O | X | X | X | X 
 | [pgr_kDijkstra(Path)](#pgr_kdijkstrapath) | O | O | X | X | X | X 
-| [pgr_ksp](#pgr_ksp) | O | R | R | R |R | R
+| [pgr_ksp](#pgr_ksp) | O | RM | RM | RM |RM | RM 
 | [pgr_trsp(Node)](#pgr_trspnode) | O | int | int  | | 
 | [pgr_trsp(Edge)](#pgr_trspedge) | O | int | int  | |
 | [pgr_trsp(via edges)](#pgr_trspvia-edges) | X | O | int  | | 
