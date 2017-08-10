@@ -33,6 +33,7 @@ In the following table:
 | [pgr_bdastar](#pgr_bdastar) | O | int | int  | | 
 | [pgr_bddijkstra](#pgr_bddijkstra) | O | int | int  | | 
 | [pgr_dijkstra](#pgr_dijkstra) | I | A, MST | A, MST | A, MST  |A, MST  | A, MST 
+| [pgr_dijkstraCost](#pgr_dijkstracost) | X | A, MST | A, MST | A, MST  |A, MST  | A, MST 
 | [pgr_drivingdistance](#pgr_drivingdistance) | I | A, MS | A, MS | A, MS |A, MS | A, MS
 | [pgr_kDijkstra(Cost)](#pgr_kdijkstracost) | I | I | X | X | X | X 
 | [pgr_kDijkstra(Path)](#pgr_kdijkstrapath) | I | I | X | X | X | X 
