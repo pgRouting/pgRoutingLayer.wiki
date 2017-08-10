@@ -35,8 +35,8 @@ In the following table:
 | [pgr_dijkstra](#pgr_dijkstra) | I | A, MST | A, MST | A, MST  |A, MST  | A, MST 
 | [pgr_dijkstraCost](#pgr_dijkstracost) | X | A, MST | A, MST | A, MST  |A, MST  | A, MST 
 | [pgr_drivingdistance](#pgr_drivingdistance) | I | A, MS | A, MS | A, MS |A, MS | A, MS
-| [pgr_kDijkstra(Cost)](#pgr_kdijkstracost) | I | I | X | X | X | X 
-| [pgr_kDijkstra(Path)](#pgr_kdijkstrapath) | I | I | X | X | X | X 
+| [pgr_kDijkstra(Cost)](#pgr_kdijkstracost) | I, MT | I, MT | X | X | X | X 
+| [pgr_kDijkstra(Path)](#pgr_kdijkstrapath) | I, MT | I, MT | X | X | X | X 
 | [pgr_ksp](#pgr_ksp) | I | A, MST | A, MST | A, MST  |A, MST  | A, MST 
 | [pgr_trsp(Node)](#pgr_trspnode) | I | I | I  | I | I | I 
 | [pgr_trsp(Edge)](#pgr_trspedge) | I | I | I  | I | I | I 
