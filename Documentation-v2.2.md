@@ -1,5 +1,6 @@
 # General
-* [pgRouting] (http://pgrouting.org/) home page.
+* [pgRouting](http://pgrouting.org/) home page.
+* [[ Supported functions | #pgroutinglayer-22-supported-functions]]
 
 # pgRoutingLayer 2.2 Supported functions
 
