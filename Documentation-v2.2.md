@@ -20,8 +20,8 @@ This 2.2 version of pgRoutingLayer works depending on the pgRouting version as f
 In the following table:
 - an "X" means that the function is not available
 - an "A" means that the function supports ANY-INTEGER & ANY-NUMERICAL
-  - ANY-INTEGER: `samllint`. `integer`, `bigint`
-  - ANY-NUMERICAL: `samllint`, `integer`, `bigint`, `real`, `float`
+  - ANY-INTEGER: `smallint`, `integer`, `bigint`
+  - ANY-NUMERICAL: `smallint`, `integer`, `bigint`, `real`, `float`
 - an "M" means that multiple:
   - "S" sources can be used.
   - "T" targets can be used.
