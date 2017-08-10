@@ -4,33 +4,41 @@
 
 # pgRoutingLayer v2.2 Supported functions
 
-For the following table.
+All pgRouting functions from version pgr-2.0 only support **integer** on identifiers and **float8** on costs. Functions like pgr_dijkstra only work for one source to one target.
+pgRouting is being rewritten gradually to support ANY-INTEGER & ANY-NUMERICAL and also to support one/many sources to one/many targets.
 
-* All pgRouting functions from version 2.0 only support **integer** on identifiers and **float8** on costs.
-* Starting from 2.1 some functions are able to use ANY-INTEGER for identifiers and ANY-NUMERICAL for costs, indicated with **ANY**.
-* Some new functionality have one/many to one/many options like pgr_dijkstra. Indicated with **many**
-* Some functionality has being deprecated, indicated with **dep**
-* For this plug-in pgr_alphashape is based on the results of pgr_drivingDistance with one starting point
-* The plug-in adjusts automatically to the signature of the pgRouting version installed in the connected database.
-* Depending on the pgRouting Version
+This 2.2 version of pgRoutingLayer works depending on the pgRouting version as follows:
+- About deprecated functions:
+  - If the function has being deprecated on pgr-2.1, then the function will not show on pgr-versions >= 2.1
+  - If the function has being deprecated on pgr-2.2, then the function will not show on pgr-versions >= 2.2
+  - etc
+- About re-factored functions with support on one/many sources to one/many targets also support ANY-INTEGER & ANY-NUMERICAL:
+  - If the function was re-factored on pgr-2.1, then the re-factored version is used on pgr-versions >= 2.1
+  - If the function was re-factored on pgr-2.2, then the re-factored version is used on pgr-versions >= 2.2
+  - etc
+
+In the following table:
+- an "X" means that the function is not available
+- an "R" means that the function is using the re-factored version (supporting ANY-INTEGER & ANY-NUMERICAL)
+- an "O" means that the function is using the original function (supporting `id` and `float`)
 
 
 | function | manual | pgr 2.0 | pgr 2.1 | pgr 2.2 | pgr 2.3 |pgr 2.4 |pgr 2.5 |
 | ----------| ------ | -----| -----| ----| -----| -----| ----|
-| [pgr_alphaShape](#pgr_alphashape) | int | ANY  | ANY | | | 
-| [pgr_astar](#pgr_astar)| int | int | int  | | | 
-| [pgr_bdastar](#pgr_bdastar) | int | int | int  | | | 
-| [pgr_bddijkstra](#pgr_bddijkstra) | int | int | int  | | | 
-| [pgr_dijkstra](#pgr_dijkstra) | int/one | ANY/many  | ANY/many  | | | 
-| [pgr_drivingdistance](#pgr_drivingdistance) | int/one | ANY/many  | ANY/many  | | | 
-| [pgr_kDijkstra(Cost)](#pgr_kdijkstracost) | int | int | dep int | | | 
-| [pgr_kDijkstra(Path)](#pgr_kdijkstrapath) | int | int | dep int -> pgr_dijkstra | | | 
-| [pgr_ksp](#pgr_ksp) | int | ANY  | ANY  | | | 
-| [pgr_trsp(Node)](#pgr_trspnode) | int | int | int  | | | 
-| [pgr_trsp(Edge)](#pgr_trspedge) | int | int | int  | | | 
-| [pgr_trsp(via edges)](#pgr_trspvia-edges) | -- | int | int  | | | 
-| [pgr_trsp(via vertex)](#pgr_trspvia-vertex) | -- | int | int  | | | 
-| [pgr_tsp(Euclidean distances)](#pgr_tspeuclidean-distances) | int | int | int  | | | 
+| [pgr_alphaShape](#pgr_alphashape) | O | ANY  | ANY | | | 
+| [pgr_astar](#pgr_astar)| O | int | int  | | | 
+| [pgr_bdastar](#pgr_bdastar) | O | int | int  | | | 
+| [pgr_bddijkstra](#pgr_bddijkstra) | O | int | int  | | | 
+| [pgr_dijkstra](#pgr_dijkstra) | O | R | ANY/many  | | | 
+| [pgr_drivingdistance](#pgr_drivingdistance) | O | ANY/many  | ANY/many  | | | 
+| [pgr_kDijkstra(Cost)](#pgr_kdijkstracost) | O | int | dep int | | | 
+| [pgr_kDijkstra(Path)](#pgr_kdijkstrapath) | O | int | dep int -> pgr_dijkstra | | | 
+| [pgr_ksp](#pgr_ksp) | O | ANY  | ANY  | | | 
+| [pgr_trsp(Node)](#pgr_trspnode) | O | int | int  | | | 
+| [pgr_trsp(Edge)](#pgr_trspedge) | O | int | int  | | | 
+| [pgr_trsp(via edges)](#pgr_trspvia-edges) | X | O | int  | | | 
+| [pgr_trsp(via vertex)](#pgr_trspvia-vertex) | X | O | int  | | | 
+| [pgr_tsp(Euclidean distances)](#pgr_tspeuclidean-distances) | X | int | int  | | | 
 
 
 
