@@ -23,7 +23,7 @@ In the following table:
 - an "M" means that multiple:
   - "S" sources can be used.
   - "T" targets can be used.
-- an "I" means that the function supports `id` and `float`
+- an "I" means that the function supports `int` and `float`
 
 
 | function |  pgr 2.0 | pgr 2.1 | pgr 2.2 | pgr 2.3 |pgr 2.4 |pgr 2.5 |
