@@ -4,7 +4,7 @@ Currently, it supports pgRouting's following functions.
 
 - [Anita Graser quick Start](https://anitagraser.com/tag/pgrouting-layer)
 
-# pgRoutingLayer for 2.1 Supported functions **WORK IN PROGRESS**
+# pgRoutingLayer for 2.1 Supported functions
 
 For the following table.
 
