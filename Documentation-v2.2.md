@@ -28,19 +28,19 @@ In the following table:
 
 | function |  pgr 2.0 | pgr 2.1 | pgr 2.2 | pgr 2.3 |pgr 2.4 |pgr 2.5 |
 | ----------| ------ | -----| -----| ----| -----| -----|
-| [pgr_alphaShape](#pgr_alphashape) | O | ANY  | ANY | | 
-| [pgr_astar](#pgr_astar)| O | int | int  | | 
+| [pgr_alphaShape](#pgr_alphashape) | I | ANY  | ANY | | 
+| [pgr_astar](#pgr_astar)| I | I | I | | 
 | [pgr_bdastar](#pgr_bdastar) | O | int | int  | | 
 | [pgr_bddijkstra](#pgr_bddijkstra) | O | int | int  | | 
 | [pgr_dijkstra](#pgr_dijkstra) | I | A, MST | A, MST | A, MST  |A, MST  | A, MST 
 | [pgr_drivingdistance](#pgr_drivingdistance) | I | A, MS | A, MS | A, MS |A, MS | A, MS
 | [pgr_kDijkstra(Cost)](#pgr_kdijkstracost) | I | I | X | X | X | X 
 | [pgr_kDijkstra(Path)](#pgr_kdijkstrapath) | I | I | X | X | X | X 
-| [pgr_ksp](#pgr_ksp) | I | A, MS, MT | A, MS, MT | A, MS, MT  |A, MS, MT  | A, MS, MT 
-| [pgr_trsp(Node)](#pgr_trspnode) | I | I | I  | | 
-| [pgr_trsp(Edge)](#pgr_trspedge) | I | I | I  | |
-| [pgr_trsp(via edges)](#pgr_trspvia-edges) | X | I | int  | | 
-| [pgr_trsp(via vertex)](#pgr_trspvia-vertex) | X | I | int  | | 
+| [pgr_ksp](#pgr_ksp) | I | A, MST | A, MST | A, MST  |A, MST  | A, MST 
+| [pgr_trsp(Node)](#pgr_trspnode) | I | I | I  | I | I | I 
+| [pgr_trsp(Edge)](#pgr_trspedge) | I | I | I  | I | I | I 
+| [pgr_trsp(via edges)](#pgr_trspvia-edges) | X | I | I | I | I 
+| [pgr_trsp(via vertex)](#pgr_trspvia-vertex) | X | I | I | I | I 
 | [pgr_tsp(Euclidean distances)](#pgr_tspeuclidean-distances) | X | int | int  | |  
 
 
