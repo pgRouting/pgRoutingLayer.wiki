@@ -19,9 +19,9 @@ This 2.2 version of pgRoutingLayer works depending on the pgRouting version as f
 
 In the following table:
 - an "X" means that the function is not available
-- an "R" means that the function is using the re-factored version (supporting ANY-INTEGER & ANY-NUMERICAL)
+- an "A" means that the function supports ANY-INTEGER & ANY-NUMERICAL
 - an "M" means that "many" sources/targets can be used.
-- an "O" means that the function is using the original function (supporting `id` and `float`)
+- an "I" means that the function supports `id` and `float`
 
 
 | function |  pgr 2.0 | pgr 2.1 | pgr 2.2 | pgr 2.3 |pgr 2.4 |pgr 2.5 |
@@ -30,15 +30,15 @@ In the following table:
 | [pgr_astar](#pgr_astar)| O | int | int  | | 
 | [pgr_bdastar](#pgr_bdastar) | O | int | int  | | 
 | [pgr_bddijkstra](#pgr_bddijkstra) | O | int | int  | | 
-| [pgr_dijkstra](#pgr_dijkstra) | O | RM | RM | RM |RM | RM 
-| [pgr_drivingdistance](#pgr_drivingdistance) | O | RM | RM | RM |RM | RM 
-| [pgr_kDijkstra(Cost)](#pgr_kdijkstracost) | O | O | X | X | X | X 
-| [pgr_kDijkstra(Path)](#pgr_kdijkstrapath) | O | O | X | X | X | X 
-| [pgr_ksp](#pgr_ksp) | O | RM | RM | RM |RM | RM 
-| [pgr_trsp(Node)](#pgr_trspnode) | O | int | int  | | 
-| [pgr_trsp(Edge)](#pgr_trspedge) | O | int | int  | |
-| [pgr_trsp(via edges)](#pgr_trspvia-edges) | X | O | int  | | 
-| [pgr_trsp(via vertex)](#pgr_trspvia-vertex) | X | O | int  | | 
+| [pgr_dijkstra](#pgr_dijkstra) | I | A, M | A, M | A, M |A, M | A, M
+| [pgr_drivingdistance](#pgr_drivingdistance) | I | A, M | A, M | A, M |A, M | A, M 
+| [pgr_kDijkstra(Cost)](#pgr_kdijkstracost) | I | I | X | X | X | X 
+| [pgr_kDijkstra(Path)](#pgr_kdijkstrapath) | I | I | X | X | X | X 
+| [pgr_ksp](#pgr_ksp) | I | A, M | A, M | A, M |A, M | A, M
+| [pgr_trsp(Node)](#pgr_trspnode) | I | I | I  | | 
+| [pgr_trsp(Edge)](#pgr_trspedge) | I | I | I  | |
+| [pgr_trsp(via edges)](#pgr_trspvia-edges) | X | I | int  | | 
+| [pgr_trsp(via vertex)](#pgr_trspvia-vertex) | X | I | int  | | 
 | [pgr_tsp(Euclidean distances)](#pgr_tspeuclidean-distances) | X | int | int  | |  
 
 
