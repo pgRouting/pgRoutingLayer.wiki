@@ -1,6 +1,39 @@
 # General
 * [pgRouting] (http://pgrouting.org/) home page.
 
+# pgRoutingLayer 2.2 Supported functions
+
+For the following table.
+
+* All pgRouting functions from version 2.0 only support **integer** on identifiers and **float8** on costs.
+* Starting from 2.1 some functions are able to use ANY-INTEGER for identifiers and ANY-NUMERICAL for costs, indicated with **ANY**.
+* Some new functionality have one/many to one/many options like pgr_dijkstra. Indicated with **many**
+* Some functionality has being deprecated, indicated with **dep**
+* For this plug-in pgr_alphashape is based on the results of pgr_drivingDistance with one starting point
+* The plug-in adjusts automatically to the signature of the pgRouting version installed in the connected database.
+* the table includes the status if used with 2.2
+
+
+| function | manual | 2.0 | 2.1 | 2.2
+| ----------| ------ | -----| -----| ----|
+| pgr_alphaShape | [pgr_alphaShape](https://github.com/pgRouting/pgRoutingLayer/wiki/pgRoutingLayers-for-2.1#pgr_alphashape) | int | ANY  | ANY 
+| pgr_astar | [pgr_astar](https://github.com/pgRouting/pgRoutingLayer/wiki/pgRoutingLayers-for-2.1#pgr_astar)| int | int | int 
+| pgr_bdAstar| [pgr_bdastar](https://github.com/pgRouting/pgRoutingLayer/wiki/pgRoutingLayers-for-2.1#pgr_bdastar) | int | int | int 
+| pgr_bdDijkstra| [pgr_bddijkstra](https://github.com/pgRouting/pgRoutingLayer/wiki/pgRoutingLayers-for-2.1#pgr_bddijkstra) | int | int | int 
+| pgr_dijkstra | [pgr_dijkstra](https://github.com/pgRouting/pgRoutingLayer/wiki/pgRoutingLayers-for-2.1#pgr_dijkstra) | int/one | ANY/many  | ANY/many 
+| pgr_drivingDistance| [pgr_drivingdistance](https://github.com/pgRouting/pgRoutingLayer/wiki/pgRoutingLayers-for-2.1#pgr_drivingdistance) | int/one | ANY/many  | ANY/many 
+| pgr_kDijkstra(Cost)| [pgr_kDijkstra(Cost)](https://github.com/pgRouting/pgRoutingLayer/wiki/pgRoutingLayers-for-2.1#pgr_kdijkstracost) | int | int | dep int
+| pgr_kDijkstra(Path)| [pgr_kDijkstra(Path)](https://github.com/pgRouting/pgRoutingLayer/wiki/pgRoutingLayers-for-2.1#pgr_kdijkstrapath) | int | int | dep int -> pgr_dijkstra
+| pgr_ksp| [pgr_ksp](https://github.com/pgRouting/pgRoutingLayer/wiki/pgRoutingLayers-for-2.1#pgr_ksp) | int | ANY  | ANY 
+| pgr_trsp(Node)| [pgr_trsp(Node)](https://github.com/pgRouting/pgRoutingLayer/wiki/pgRoutingLayers-for-2.1#pgr_trspnode) | int | int | int 
+| pgr_trsp(Edge)| [pgr_trsp(Edge)](https://github.com/pgRouting/pgRoutingLayer/wiki/pgRoutingLayers-for-2.1#pgr_trspedge) | int | int | int 
+| pgr_trsp(via edges)| [pgr_trsp(via edges)](https://github.com/pgRouting/pgRoutingLayer/wiki/pgRoutingLayers-for-2.1#pgr_trspvia-edges) | -- | int | int 
+| pgr_trsp(via vertex)| [pgr_trsp(via vertex)](https://github.com/pgRouting/pgRoutingLayer/wiki/pgRoutingLayers-for-2.1#pgr_trspvia-vertex) | -- | int | int 
+| pgr_tspe(Euclidean-distances) | [pgr_tsp(Euclidean distances)](https://github.com/pgRouting/pgRoutingLayer/wiki/pgRoutingLayers-for-2.1#pgr_tspeuclidean-distances) | int | int | int 
+
+
+
+
 * For naming:
   * < U|D >:
     - U = Undirected
