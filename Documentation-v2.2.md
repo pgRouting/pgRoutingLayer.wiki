@@ -1,8 +1,8 @@
 # General
 * [pgRouting](http://pgrouting.org/) home page.
-* [[ Supported functions | #pgroutinglayer-22-supported-functions]]
+* [Supported functions](#pgroutinglayer-v22-supported-functions)
 
-# pgRoutingLayer 2.2 Supported functions
+# pgRoutingLayer v2.2 Supported functions
 
 For the following table.
 
@@ -12,10 +12,10 @@ For the following table.
 * Some functionality has being deprecated, indicated with **dep**
 * For this plug-in pgr_alphashape is based on the results of pgr_drivingDistance with one starting point
 * The plug-in adjusts automatically to the signature of the pgRouting version installed in the connected database.
-* the table includes the status if used with 2.2
+* Depending on the pgRouting Version
 
 
-| function | manual | 2.0 | 2.1 | 2.2
+| function | manual | pgr 2.0 | pgr 2.1 | pgr 2.2
 | ----------| ------ | -----| -----| ----|
 | pgr_alphaShape | [pgr_alphaShape](https://github.com/pgRouting/pgRoutingLayer/wiki/pgRoutingLayers-for-2.1#pgr_alphashape) | int | ANY  | ANY 
 | pgr_astar | [pgr_astar](https://github.com/pgRouting/pgRoutingLayer/wiki/pgRoutingLayers-for-2.1#pgr_astar)| int | int | int 
@@ -30,7 +30,7 @@ For the following table.
 | pgr_trsp(Edge)| [pgr_trsp(Edge)](https://github.com/pgRouting/pgRoutingLayer/wiki/pgRoutingLayers-for-2.1#pgr_trspedge) | int | int | int 
 | pgr_trsp(via edges)| [pgr_trsp(via edges)](https://github.com/pgRouting/pgRoutingLayer/wiki/pgRoutingLayers-for-2.1#pgr_trspvia-edges) | -- | int | int 
 | pgr_trsp(via vertex)| [pgr_trsp(via vertex)](https://github.com/pgRouting/pgRoutingLayer/wiki/pgRoutingLayers-for-2.1#pgr_trspvia-vertex) | -- | int | int 
-| pgr_tspe(Euclidean-distances) | [pgr_tsp(Euclidean distances)](https://github.com/pgRouting/pgRoutingLayer/wiki/pgRoutingLayers-for-2.1#pgr_tspeuclidean-distances) | int | int | int 
+| pgr_tsp(Euclidean-distances) | [pgr_tsp(Euclidean distances)](https://github.com/pgRouting/pgRoutingLayer/wiki/pgRoutingLayers-for-2.1#pgr_tspeuclidean-distances) | int | int | int 
 
 
 
