@@ -29,9 +29,9 @@ In the following table:
 | function |  pgr 2.0 | pgr 2.1 | pgr 2.2 | pgr 2.3 |pgr 2.4 |pgr 2.5 |
 | ----------| ------ | -----| -----| ----| -----| -----|
 | [pgr_alphaShape](#pgr_alphashape) | I | A | A | A | A | A
-| [pgr_astar](#pgr_astar)| I | I | I |  I | A | A, MST
+| [pgr_astar](#pgr_astar)| I | I | I |  A | A, MST | A, MST
 | [pgr_bdastar](#pgr_bdastar) | I | I | I |  I | I | A, MST
-| [pgr_bddijkstra](#pgr_bddijkstra) | I | I | I |  I | A, MST
+| [pgr_bddijkstra](#pgr_bddijkstra) | I | I | I |  A | A, MST
 | [pgr_dijkstra](#pgr_dijkstra) | I | A, MST | A, MST | A, MST  |A, MST  | A, MST 
 | [pgr_dijkstraCost](#pgr_dijkstracost) | X | A, MST | A, MST | A, MST  |A, MST  | A, MST 
 | [pgr_drivingdistance](#pgr_drivingdistance) | I | A, MS | A, MS | A, MS |A, MS | A, MS
