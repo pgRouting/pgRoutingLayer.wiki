@@ -20,8 +20,9 @@ This 2.2 version of pgRoutingLayer works depending on the pgRouting version as f
 In the following table:
 - an "X" means that the function is not available
 - an "A" means that the function supports ANY-INTEGER & ANY-NUMERICAL
-- an "MS" means that many sources can be used.
-- an "MT" means that many targets can be used.
+- an "M" means that multiple:
+  - "S" sources can be used.
+  - "T" targets can be used.
 - an "I" means that the function supports `id` and `float`
 
 
@@ -31,7 +32,7 @@ In the following table:
 | [pgr_astar](#pgr_astar)| O | int | int  | | 
 | [pgr_bdastar](#pgr_bdastar) | O | int | int  | | 
 | [pgr_bddijkstra](#pgr_bddijkstra) | O | int | int  | | 
-| [pgr_dijkstra](#pgr_dijkstra) | I | A, MS, MT | A, MS, MT | A, MS, MT  |A, MS, MT  | A, MS, MT 
+| [pgr_dijkstra](#pgr_dijkstra) | I | A, MST | A, MST | A, MST  |A, MST  | A, MST 
 | [pgr_drivingdistance](#pgr_drivingdistance) | I | A, MS | A, MS | A, MS |A, MS | A, MS
 | [pgr_kDijkstra(Cost)](#pgr_kdijkstracost) | I | I | X | X | X | X 
 | [pgr_kDijkstra(Path)](#pgr_kdijkstrapath) | I | I | X | X | X | X 
