@@ -31,7 +31,7 @@ In the following table:
 | [pgr_alphaShape](#pgr_alphashape) | I | A | A | A | A | A
 | [pgr_astar](#pgr_astar)| I | I | I |  I | A, MST | A, MST
 | [pgr_bdastar](#pgr_bdastar) | I | I | I |  I | I | A, MST
-| [pgr_bddijkstra](#pgr_bddijkstra) | I | I | I |  A | A, MST
+| [pgr_bddijkstra](#pgr_bddijkstra) | I | I | I |  I | A | A, MST
 | [pgr_dijkstra](#pgr_dijkstra) | I | A, MST | A, MST | A, MST  |A, MST  | A, MST 
 | [pgr_dijkstraCost](#pgr_dijkstracost) | X | A, MST | A, MST | A, MST  |A, MST  | A, MST 
 | [pgr_drivingdistance](#pgr_drivingdistance) | I | A, MS | A, MS | A, MS |A, MS | A, MS
