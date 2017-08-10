@@ -29,11 +29,11 @@ In the following table:
 | [pgr_astar](#pgr_astar)| O | int | int  | | 
 | [pgr_bdastar](#pgr_bdastar) | O | int | int  | | 
 | [pgr_bddijkstra](#pgr_bddijkstra) | O | int | int  | | 
-| [pgr_dijkstra](#pgr_dijkstra) | O | R | ANY/many  | | | 
-| [pgr_drivingdistance](#pgr_drivingdistance) | O | ANY/many  | ANY/many  | | 
+| [pgr_dijkstra](#pgr_dijkstra) | O | R | R | R |R | R 
+| [pgr_drivingdistance](#pgr_drivingdistance) | O | R | R | R |R | R
 | [pgr_kDijkstra(Cost)](#pgr_kdijkstracost) | O | O | X | X | X | X 
 | [pgr_kDijkstra(Path)](#pgr_kdijkstrapath) | O | O | X | X | X | X 
-| [pgr_ksp](#pgr_ksp) | O | ANY  | ANY  | | 
+| [pgr_ksp](#pgr_ksp) | O | R | R | R |R | R
 | [pgr_trsp(Node)](#pgr_trspnode) | O | int | int  | | 
 | [pgr_trsp(Edge)](#pgr_trspedge) | O | int | int  | |
 | [pgr_trsp(via edges)](#pgr_trspvia-edges) | X | O | int  | | 
