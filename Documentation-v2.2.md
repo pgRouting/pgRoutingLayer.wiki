@@ -23,7 +23,7 @@ In the following table:
 - an "O" means that the function is using the original function (supporting `id` and `float`)
 
 
-| function | manual | pgr 2.0 | pgr 2.1 | pgr 2.2 | pgr 2.3 |pgr 2.4 |pgr 2.5 |
+| function |  pgr 2.0 | pgr 2.1 | pgr 2.2 | pgr 2.3 |pgr 2.4 |pgr 2.5 |
 | ----------| ------ | -----| -----| ----| -----| -----| ----|
 | [pgr_alphaShape](#pgr_alphashape) | O | ANY  | ANY | | | 
 | [pgr_astar](#pgr_astar)| O | int | int  | | | 
