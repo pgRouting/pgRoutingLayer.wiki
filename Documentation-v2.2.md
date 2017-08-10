@@ -39,8 +39,8 @@ In the following table:
 | [pgr_ksp](#pgr_ksp) | I | A, MST | A, MST | A, MST  |A, MST  | A, MST 
 | [pgr_trsp(Node)](#pgr_trspnode) | I | I | I  | I | I | I 
 | [pgr_trsp(Edge)](#pgr_trspedge) | I | I | I  | I | I | I 
-| [pgr_trsp(via edges)](#pgr_trspvia-edges) | X | I | I | I | I 
-| [pgr_trsp(via vertex)](#pgr_trspvia-vertex) | X | I | I | I | I 
+| [pgr_trsp(via edges)](#pgr_trspvia-edges) | X | I | I | I | I | I
+| [pgr_trsp(via vertex)](#pgr_trspvia-vertex) | X | I | I | I | I | I
 | [pgr_tsp(Euclidean distances)](#pgr_tspeuclidean-distances) | X | int | int  | |  
 
 
