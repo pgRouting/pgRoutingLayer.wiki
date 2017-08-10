@@ -24,21 +24,21 @@ In the following table:
 
 
 | function |  pgr 2.0 | pgr 2.1 | pgr 2.2 | pgr 2.3 |pgr 2.4 |pgr 2.5 |
-| ----------| ------ | -----| -----| ----| -----| -----| ----|
-| [pgr_alphaShape](#pgr_alphashape) | O | ANY  | ANY | | | 
-| [pgr_astar](#pgr_astar)| O | int | int  | | | 
-| [pgr_bdastar](#pgr_bdastar) | O | int | int  | | | 
-| [pgr_bddijkstra](#pgr_bddijkstra) | O | int | int  | | | 
+| ----------| ------ | -----| -----| ----| -----| -----|
+| [pgr_alphaShape](#pgr_alphashape) | O | ANY  | ANY | | 
+| [pgr_astar](#pgr_astar)| O | int | int  | | 
+| [pgr_bdastar](#pgr_bdastar) | O | int | int  | | 
+| [pgr_bddijkstra](#pgr_bddijkstra) | O | int | int  | | 
 | [pgr_dijkstra](#pgr_dijkstra) | O | R | ANY/many  | | | 
-| [pgr_drivingdistance](#pgr_drivingdistance) | O | ANY/many  | ANY/many  | | | 
-| [pgr_kDijkstra(Cost)](#pgr_kdijkstracost) | O | int | dep int | | | 
-| [pgr_kDijkstra(Path)](#pgr_kdijkstrapath) | O | int | dep int -> pgr_dijkstra | | | 
-| [pgr_ksp](#pgr_ksp) | O | ANY  | ANY  | | | 
-| [pgr_trsp(Node)](#pgr_trspnode) | O | int | int  | | | 
-| [pgr_trsp(Edge)](#pgr_trspedge) | O | int | int  | | | 
-| [pgr_trsp(via edges)](#pgr_trspvia-edges) | X | O | int  | | | 
-| [pgr_trsp(via vertex)](#pgr_trspvia-vertex) | X | O | int  | | | 
-| [pgr_tsp(Euclidean distances)](#pgr_tspeuclidean-distances) | X | int | int  | | | 
+| [pgr_drivingdistance](#pgr_drivingdistance) | O | ANY/many  | ANY/many  | | 
+| [pgr_kDijkstra(Cost)](#pgr_kdijkstracost) | O | O | X | X | X | X 
+| [pgr_kDijkstra(Path)](#pgr_kdijkstrapath) | O | O | X | X | X | X 
+| [pgr_ksp](#pgr_ksp) | O | ANY  | ANY  | | 
+| [pgr_trsp(Node)](#pgr_trspnode) | O | int | int  | | 
+| [pgr_trsp(Edge)](#pgr_trspedge) | O | int | int  | |
+| [pgr_trsp(via edges)](#pgr_trspvia-edges) | X | O | int  | | 
+| [pgr_trsp(via vertex)](#pgr_trspvia-vertex) | X | O | int  | | 
+| [pgr_tsp(Euclidean distances)](#pgr_tspeuclidean-distances) | X | int | int  | |  
 
 
 
