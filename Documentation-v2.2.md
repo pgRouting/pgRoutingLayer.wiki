@@ -17,20 +17,20 @@ For the following table.
 
 | function | manual | pgr 2.0 | pgr 2.1 | pgr 2.2
 | ----------| ------ | -----| -----| ----|
-| pgr_alphaShape | [pgr_alphaShape](https://github.com/pgRouting/pgRoutingLayer/wiki/pgRoutingLayers-for-2.1#pgr_alphashape) | int | ANY  | ANY 
-| pgr_astar | [pgr_astar](https://github.com/pgRouting/pgRoutingLayer/wiki/pgRoutingLayers-for-2.1#pgr_astar)| int | int | int 
-| pgr_bdAstar| [pgr_bdastar](https://github.com/pgRouting/pgRoutingLayer/wiki/pgRoutingLayers-for-2.1#pgr_bdastar) | int | int | int 
-| pgr_bdDijkstra| [pgr_bddijkstra](https://github.com/pgRouting/pgRoutingLayer/wiki/pgRoutingLayers-for-2.1#pgr_bddijkstra) | int | int | int 
-| pgr_dijkstra | [pgr_dijkstra](https://github.com/pgRouting/pgRoutingLayer/wiki/pgRoutingLayers-for-2.1#pgr_dijkstra) | int/one | ANY/many  | ANY/many 
-| pgr_drivingDistance| [pgr_drivingdistance](https://github.com/pgRouting/pgRoutingLayer/wiki/pgRoutingLayers-for-2.1#pgr_drivingdistance) | int/one | ANY/many  | ANY/many 
-| pgr_kDijkstra(Cost)| [pgr_kDijkstra(Cost)](https://github.com/pgRouting/pgRoutingLayer/wiki/pgRoutingLayers-for-2.1#pgr_kdijkstracost) | int | int | dep int
-| pgr_kDijkstra(Path)| [pgr_kDijkstra(Path)](https://github.com/pgRouting/pgRoutingLayer/wiki/pgRoutingLayers-for-2.1#pgr_kdijkstrapath) | int | int | dep int -> pgr_dijkstra
-| pgr_ksp| [pgr_ksp](https://github.com/pgRouting/pgRoutingLayer/wiki/pgRoutingLayers-for-2.1#pgr_ksp) | int | ANY  | ANY 
-| pgr_trsp(Node)| [pgr_trsp(Node)](https://github.com/pgRouting/pgRoutingLayer/wiki/pgRoutingLayers-for-2.1#pgr_trspnode) | int | int | int 
-| pgr_trsp(Edge)| [pgr_trsp(Edge)](https://github.com/pgRouting/pgRoutingLayer/wiki/pgRoutingLayers-for-2.1#pgr_trspedge) | int | int | int 
-| pgr_trsp(via edges)| [pgr_trsp(via edges)](https://github.com/pgRouting/pgRoutingLayer/wiki/pgRoutingLayers-for-2.1#pgr_trspvia-edges) | -- | int | int 
-| pgr_trsp(via vertex)| [pgr_trsp(via vertex)](https://github.com/pgRouting/pgRoutingLayer/wiki/pgRoutingLayers-for-2.1#pgr_trspvia-vertex) | -- | int | int 
-| pgr_tsp(Euclidean-distances) | [pgr_tsp(Euclidean distances)](https://github.com/pgRouting/pgRoutingLayer/wiki/pgRoutingLayers-for-2.1#pgr_tspeuclidean-distances) | int | int | int 
+| pgr_alphaShape | [pgr_alphaShape](#pgr_alphashape) | int | ANY  | ANY 
+| pgr_astar | [pgr_astar](#pgr_astar)| int | int | int 
+| pgr_bdAstar| [pgr_bdastar](#pgr_bdastar) | int | int | int 
+| pgr_bdDijkstra| [pgr_bddijkstra](#pgr_bddijkstra) | int | int | int 
+| pgr_dijkstra | [pgr_dijkstra](#pgr_dijkstra) | int/one | ANY/many  | ANY/many 
+| pgr_drivingDistance| [pgr_drivingdistance](#pgr_drivingdistance) | int/one | ANY/many  | ANY/many 
+| pgr_kDijkstra(Cost)| [pgr_kDijkstra(Cost)](#pgr_kdijkstracost) | int | int | dep int
+| pgr_kDijkstra(Path)| [pgr_kDijkstra(Path)](#pgr_kdijkstrapath) | int | int | dep int -> pgr_dijkstra
+| pgr_ksp| [pgr_ksp](#pgr_ksp) | int | ANY  | ANY 
+| pgr_trsp(Node)| [pgr_trsp(Node)](#pgr_trspnode) | int | int | int 
+| pgr_trsp(Edge)| [pgr_trsp(Edge)](#pgr_trspedge) | int | int | int 
+| pgr_trsp(via edges)| [pgr_trsp(via edges)](#pgr_trspvia-edges) | -- | int | int 
+| pgr_trsp(via vertex)| [pgr_trsp(via vertex)](#pgr_trspvia-vertex) | -- | int | int 
+| pgr_tsp(Euclidean-distances) | [pgr_tsp(Euclidean distances)](#pgr_tspeuclidean-distances) | int | int | int 
 
 
 
