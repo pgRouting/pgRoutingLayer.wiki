@@ -1,8 +1,9 @@
 # General
 * [pgRouting](http://pgrouting.org/) home page.
-* [Supported functions](#pgroutinglayer-v22-supported-functions)
+* [Supported functions](#supported-functions)
+* [Layer Naming Convention](#layer-naming-convention)
 
-# pgRoutingLayer v2.2 Supported functions
+## Supported functions
 
 All pgRouting functions from version pgr-2.0 only support **integer** on identifiers and **float8** on costs. Functions like pgr_dijkstra only work for one source to one target.
 pgRouting is being rewritten gradually to support ANY-INTEGER & ANY-NUMERICAL and also to support one/many sources to one/many targets.
@@ -46,19 +47,21 @@ In the following table:
 | [pgr_trsp(via vertex)](#pgr_trspvia-vertex) | X | I | I | I | I | I
 | [pgr_tsp(Euclidean distances)](#pgr_tspeuclidean-distances) | I | I | I | I |  I | I 
 
+## Layer Naming Convention
 
+When using the "Export" or "Export Merge" Buttons a new layer is created with the following structure:
 
+(< M >< U|D >) <function>: < parameter >  BBOX(< bbox >)
 
-* For naming:
+* Where:
+  * M = when Export Merged button is used
   * < U|D >:
     - U = Undirected
     - D = Directed
   * < bbox > = xMin yMin, xMax yMax
-  * M = when Export Merged button is used
 
-* Information about the pgr-v2.2 is also included
 
-# pgr_alphaShape
+## pgr_alphaShape
 
 * Uses BBOX of the QGIS canvas to limit the edges in the query
 * The alpha shape is based on the results of ``pgr_drivingDistance``:
@@ -72,7 +75,7 @@ In the following table:
       (< U|D >) alphashape: <source_id> dd = <value> BBOX(< bbox >)
 ```
   
-# pgr_astar
+## pgr_astar
 
 * Uses BBOX of the QGIS canvas to limit the edges in the query
 * *pgr-v2.0*, *pgr-v2.1* & *pgr-v2.2* & *pgr-v2.3*: Identifiers are converted to ``int4`` type. Costs are converted to ``float8``
@@ -253,3 +256,4 @@ LIMITATIONS
 * Buttons:
   * *Preview*: Draws in the canvas the resulting path, and a label
   * *Clear Preview*: Removes from the canvas objects generated with *Preview*
+
