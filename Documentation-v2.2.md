@@ -148,6 +148,11 @@ The export merge results
 
 ![md dijkstra 2 3 to 2 3 11 bbox -0 3 -0 12 4 3 4 12](https://cloud.githubusercontent.com/assets/5035290/14548650/6b07d810-027e-11e6-88f3-cccfc9007f09.jpg)
 
+# pgr_dijkstraCost
+
+![pgr_dijkstraCost](https://github.com/pgRouting/admin/blob/master/resources/pgRoutingLayer/2.2/pgr_dijstraCost.png)
+
+<img src="https://github.com/pgRouting/admin/blob/master/resources/pgRoutingLayer/2.2/pgr_dijstraCost.png" width="48">
 
 # pgr_drivingDistance
 * *pgr-v2.0*: Identifiers are converted to ``int4`` type. Costs are converted to ``float8``; single source
