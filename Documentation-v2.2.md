@@ -1,4 +1,6 @@
-# General
+General
+--------------
+
 * [pgRouting](http://pgrouting.org/) home page.
 * [Supported functions](#supported-functions)
 * [Layer Naming Convention](#layer-naming-convention)
@@ -59,6 +61,39 @@ When using the "Export" or "Export Merge" Buttons a new layer is created with th
     - U = Undirected
     - D = Directed
   * < bbox > = xMin yMin, xMax yMax
+
+## The Buttons
+
+There are 4 buttons for controlling how to render the pgRouting query:
+
+![buttons](https://user-images.githubusercontent.com/5035290/29241350-4feb179e-7f3d-11e7-8342-22065e60c5af.png)
+
+### Preview
+
+**Draws in the canvas the resulting path.**
+
+Creates a temporary lines on the canvas. No additional information is shown, except for  [pgr_dijkstraCost](#pgr_dijkstracost) and for [pgr_kDijkstra(Cost)](#pgr_kdijkstracost) where an annotation is also created.
+
+### Clear Preview
+**Removes from the canvas objects generated with `Preview`**
+
+When Clear Preview is called the generated temporary lines and annotation are deleted from the canvas.
+When the QGIS project is saved when there are visible annotations:
+  - Those annotations will be saved as part of the project
+  - Can be cleared with `Clear Preview` button, but the project needs to be saved again.
+On reopening a project that has annotation:
+  - The annotations will be shown, but won't be cleared using the `Clear Preview` button, they are not under the `pgRoutingLayer` GUI control
+
+### Export
+**Creates a *one row per edge* line geometry layer**
+
+
+### Export Merged
+**Creates a *one row per path* multi-line geometry layer.**
+
+
+Only one row is generated.
+Not all functions results can be merged, when that is the case then the button is dimmed.
 
 
 ## pgr_alphaShape
