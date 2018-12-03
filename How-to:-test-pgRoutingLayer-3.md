@@ -65,3 +65,40 @@ New profile name: `pgrouting`
 
 Opens a new QGIS window with the profile pgRouting, close the old window.
 
+**Close QGIS.**
+
+#  
+```
+sudo updatedb
+locate QGIS3/profiles/pgrouting/python
+```
+Create plugins directory if not exists: (for example under user vicky)
+```
+mkdir /home/vicky/.local/share/QGIS/QGIS3/profiles/pgrouting/python/plugins
+```
+
+Edit pb_tool.cfg
+
+Change the line:
+```
+plugin_path: /home/vicky/.local/share/QGIS/QGIS3/profiles/pgrouting/python/plugins
+```
+
+# Deploy the plugin
+
+```
+pb_tool deploy
+```
+
+Open QGIS
+`Plugins -> Manage and Install plugins -> Settings tab`
+Add tick mark on the form to:
+- Check for updates on startup
+- Show also experimental plugins
+
+`Plugins -> Manage and Install plugins -> Installed`
+pgRoutingLayer should show
+Add tick mark on `pgRoutingLayer`
+
+
+
