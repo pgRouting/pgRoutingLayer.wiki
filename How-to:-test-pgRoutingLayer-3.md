@@ -23,5 +23,11 @@ If you don't have it then do:
 sudo apt-get install python3-venv
 ```
 
+## Activate the environment & Install the needed software
 
+Activate the environment
+```
+source py-env/bin/activate
+```
+Install the needed software
 
