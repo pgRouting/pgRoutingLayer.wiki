@@ -45,3 +45,5 @@ pb_tool --help
 
 # Open QGIS
 
+If not install, go to and follow the instructions
+[QGIS download](https://qgis.org/en/site/forusers/alldownloads.html)
