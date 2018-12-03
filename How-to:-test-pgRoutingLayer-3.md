@@ -47,3 +47,10 @@ pb_tool --help
 
 If not install, go to and follow the instructions
 [QGIS download](https://qgis.org/en/site/forusers/alldownloads.html)
+For example:
+```
+sudo add-apt-repository "deb https://qgis.org/ubuntu bionic main"
+sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-key CAEB3DC3BDF7FB45
+sudo apt-get update
+sudo apt-get install qgis python-qgis qgis-plugin-grass
+```
