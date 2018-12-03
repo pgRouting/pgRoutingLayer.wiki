@@ -43,7 +43,7 @@ pip install pb_tool
 pb_tool --help
 ```
 
-# Open QGIS
+# Install QGIS (if not installed)
 
 If not install, go to and follow the instructions
 [QGIS download](https://qgis.org/en/site/forusers/alldownloads.html)
@@ -54,3 +54,14 @@ sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-key CAEB3DC3BDF7FB45
 sudo apt-get update
 sudo apt-get install qgis python-qgis qgis-plugin-grass
 ```
+
+# Get ready
+
+From the menu:
+`Settings -> User Profiles -> New Profile ...`
+
+Fill the form:
+New profile name: `pgrouting`
+
+Opens a new QGIS window with the profile pgRouting, close the old window.
+
