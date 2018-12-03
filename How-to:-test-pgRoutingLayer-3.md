@@ -29,5 +29,19 @@ Activate the environment
 ```
 source py-env/bin/activate
 ```
-Install the needed software
+You know its activated because the command line starts with: `(py-env)`
+
+Install the needed software (only need to do once)
+```
+sudo apt-get install pyqt5-dev-tools
+pip install pb_tool
+```
+
+## Use the pb_tool
+
+```
+pb_tool --help
+```
+
+# Open QGIS
 
