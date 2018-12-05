@@ -3,13 +3,20 @@
 December 3, 2019
 
 ## Status
-pgRoutingLayer v3.0.0 is on master
+- pgRoutingLayer v3.0.0-alpha is on master
+- pgRoutingLayer v3.0.0-beta developing is taking place in develop branch
+  - Will have the latest changes
+  - Will move to master once we think the beta version is ready
+
 
 ## Clone & Download
 ```
 git clone https://github.com/pgRouting/pgRoutingLayer
 cd pgRoutingLayer
 ```
+Don't for get to go to `git checkout develop` to try latest changes
+
+
 
 ## Prepare python virtual environment
 
