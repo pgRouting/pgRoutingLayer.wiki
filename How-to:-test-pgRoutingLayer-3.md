@@ -40,6 +40,8 @@ You know its activated because the command line starts with: `(py-env)`
 
 Install the needed software (only need to do once)
 ```
+pip install wheel
+pip install mkdocs
 sudo apt-get install pyqt5-dev-tools
 pip install pb_tool
 ```
