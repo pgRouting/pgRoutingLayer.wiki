@@ -75,3 +75,9 @@ click on: `Publish Release`
 `The Plugin Version has been successfully created.
  You do not have approval permissions, plugin version has been set unapproved.`
 * We wait a day or two for approval from QGIS team
+
+## Let people Know
+* once its approved, inform on
+  * pgrouting_dev pgrouting_user lists
+  * tweeter
+  * what ever social media
