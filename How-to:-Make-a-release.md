@@ -38,6 +38,7 @@ https://github.com/pgRouting/pgRoutingLayer/releases/tag/v3.0.0
 
 
 ## Create the zip file for uploading to QGIS Plugins repo
+[install pip](https://github.com/pgRouting/pgRoutingLayer/wiki/How-to:-test-pgRoutingLayer-3#prepare-python-virtual-environment)
 ```
 pb_tool zip
 ```
