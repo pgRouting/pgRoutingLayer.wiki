@@ -45,6 +45,12 @@ pip install mkdocs
 sudo apt-get install pyqt5-dev-tools
 pip install pb_tool
 ```
+For 20.04:
+```
+sudo apt-get install pyqt5-dev-tools
+pip install pb_tool
+```
+
 
 ## Use the pb_tool
 
