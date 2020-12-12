@@ -29,7 +29,7 @@ git show v3.0.0
 ```
 If everything is OK then push the tag
 ```
-git push tag v3.0.0
+git push origin --tag v3.0.0
 ```
 
 The tag will be created on
