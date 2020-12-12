@@ -16,6 +16,24 @@ git grep version metadata.txt
 ## Verify any other issue you see fit
 * README.md is OK?
 
+## Publish plugin on QGIS plugins
+
+* Login into: https://plugins.qgis.org/
+* Search for: pgRoutingLayer
+* Click on: `pgRoutingLayer`
+* manage -> add
+* Browse: pgRoutingLayer.zip file created locally
+* The other fields can be left blank
+* Save
+`The Plugin Version has been successfully created.
+ You do not have approval permissions, plugin version has been set unapproved.`
+* We wait a day or two for approval from QGIS team
+
+This publishing will detect errors
+If an error shows, fix and publish the plugin
+Once it is published, then push the changes to master (maybe needs to be done with a PR)
+Continue with the next steps
+
 ## Create the annotated signed tag
 [tagging basics](https://git-scm.com/book/en/v2/Git-Basics-Tagging)
 [git tag](https://git-scm.com/docs/git-tag)
@@ -64,18 +82,7 @@ Note -rc, -beta, -alpha, should be marked with `This is a pre-release`
 
 click on: `Publish Release`
 
-## Publish plugin on QGIS plugins
 
-* Login into: https://plugins.qgis.org/
-* Search for: pgRoutingLayer
-* Click on: `pgRoutingLayer`
-* manage -> add
-* Browse: pgRoutingLayer.zip file created locally
-* The other fields can be left blank
-* Save
-`The Plugin Version has been successfully created.
- You do not have approval permissions, plugin version has been set unapproved.`
-* We wait a day or two for approval from QGIS team
 
 ## Let people Know
 * once its approved, inform on
