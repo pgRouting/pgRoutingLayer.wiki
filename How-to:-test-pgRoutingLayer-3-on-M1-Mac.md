@@ -80,3 +80,20 @@ Add tick mark on the form to:
 `Plugins -> Manage and Install plugins -> Installed`
 pgRoutingLayer should show
 Add tick mark on `pgRoutingLayer`
+
+# Test
+
+```sh
+export PYTHONPATH=/Applications/QGIS.app/Contents/Resources/python:functions
+python3 -m unittest tests/test_init.py
+python3 -m unittest tests/Test_utils.py
+python3 -m unittest tests/Test_FunctionBase.py
+python3 -m unittest tests/qgis_models.py
+```
+
+But most of tests fails due to M1 Mac's arm64 compatibility.
+```
+ImportError: dlopen(/Applications/QGIS.app/Contents/Resources/python/qgis/_core.so, 0x0002): 
+tried: '/Applications/QGIS.app/Contents/Resources/python/qgis/_core.so' 
+(mach-o file, but is an incompatible architecture (have (x86_64), need (arm64e)))
+```
